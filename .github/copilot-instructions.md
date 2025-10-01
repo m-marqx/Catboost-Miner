@@ -308,7 +308,7 @@ formatter = logging.Formatter("%(levelname)s %(asctime)s: %(message)s", datefmt=
 ```
 
 ### Docstring Standard
-Uses **Numpy-style docstrings** throughout:
+Uses **Numpy-style docstrings** throughout with limit of 72 characters per line:
 ```python
 def create_rsi_feature(self, source: pd.Series, length: int) -> None:
     """

@@ -205,6 +205,14 @@ You are working on **CatBoost Miner**, a sophisticated quantitative finance ML f
 
 **Primary Objective**: Build production-ready ML classification models that generate alpha in financial markets while avoiding common pitfalls like look-ahead bias and overfitting.
 
+**Key Principles**:
+- **Data Integrity**: Ensure all data used for training and evaluation is accurate and free from leaks.
+- **Reproducibility**: Implement strict version control and documentation practices to enable reproducible research.
+- **Performance Monitoring**: Continuously monitor model performance in production and retrain as necessary.
+- **Scalability**: Design systems that can handle increasing data volumes and complexity without degradation.
+- **Maintainability**: Write clean, well-documented code that adheres to best practices and is easy for others to understand and extend.
+- **Modern Python Practices**: Use Python 3.13+ features, type hints, and follow PEP 8 standards.
+
 ## Architecture Overview
 
 ### Core Pipeline Flow
